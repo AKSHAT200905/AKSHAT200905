@@ -5,7 +5,7 @@
   <a href="https://github.com/AKSHAT200905"><img src="https://img.shields.io/badge/GitHub-AKSHAT200905-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/akshat-jain-8b447b345"><img src="https://img.shields.io/badge/LinkedIn-Akshat%20Jain-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:aj5539392@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://leetcode.com/u/AkJain2005/"><img src="https://img.shields.io/badge/LeetCode-385%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode, 385+ problems solved" /></a>
+  <a href="https://leetcode.com/u/AkJain2005/"><img src="https://img.shields.io/badge/LeetCode-385%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode, 440+ problems solved" /></a>
 </div>
 
 <br />
@@ -20,7 +20,7 @@ That question is what pulled me towards **computer vision**. Detecting a soldier
 
 On the ML side, I worked on **CamoVision X**, a detection and segmentation pipeline for camouflaged soldiers and weapons, and I'm now building an **AI traffic system** for Indian roads. On the backend side, I built **TradeRecon**, a microservices platform that reconciles trades between a trading desk and a custodian bank.
 
-Most days also include some competitive programming. I've solved 600+ DSA problems in C++, and I enjoy the way a hard problem forces you to think clearly. Away from the screen, you'll find me into athletics, reading, or exploring whatever new tech has caught my attention.
+Most days also include some competitive programming. I've solved 675+ DSA problems in C++, and I enjoy the way a hard problem forces you to think clearly. Away from the screen, you'll find me into athletics, reading, or exploring whatever new tech has caught my attention.
 
 <br clear="right" />
 
@@ -29,7 +29,7 @@ Most days also include some competitive programming. I've solved 600+ DSA proble
     <tr>
       <td align="center" width="33%"><h3>👁️ Computer Vision</h3><sub>Detection, segmentation and tracking</sub></td>
       <td align="center" width="33%"><h3>🧱 Backend systems</h3><sub>FastAPI, PostgreSQL, Docker and CI/CD</sub></td>
-      <td align="center" width="33%"><h3>🧮 Problem solving</h3><sub>560+ DSA problems in C++</sub></td>
+      <td align="center" width="33%"><h3>🧮 Problem solving</h3><sub>675+ DSA problems in C++</sub></td>
     </tr>
   </table>
 </div>
