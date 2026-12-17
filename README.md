@@ -5,7 +5,7 @@
   <a href="https://github.com/AKSHAT200905"><img src="https://img.shields.io/badge/GitHub-AKSHAT200905-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/akshat-jain-8b447b345"><img src="https://img.shields.io/badge/LinkedIn-Akshat%20Jain-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:aj5539392@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://leetcode.com/u/AkJain2005/"><img src="https://img.shields.io/badge/LeetCode-385%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode, 440+ problems solved" /></a>
+  <a href="https://leetcode.com/u/AkJain2005/"><img src="https://img.shields.io/badge/LeetCode-440%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode, 440+ problems solved" /></a>
 </div>
 
 <br />
@@ -18,7 +18,7 @@ I'm Akshat, an Information Technology student at D. J. Sanghvi College of Engine
 
 That question is what pulled me towards **computer vision**. Detecting a soldier hidden in foliage, or a rider without a helmet in a crowded junction, is only useful if the model is right often enough to act on. So I care about the whole pipeline around the model: the data it learns from, how it's measured, and how its results reach the people who need them.
 
-On the ML side, I worked on **CamoVision X**, a detection and segmentation pipeline for camouflaged soldiers and weapons, and I'm now building an **AI traffic system** for Indian roads. On the backend side, I built **TradeRecon**, a microservices platform that reconciles trades between a trading desk and a custodian bank.
+On the ML side, I worked on **CamoVision X**, a detection and segmentation pipeline for camouflaged soldiers and weapons, and I'm now building **MargDrishti**, an AI traffic system for Indian roads. On the backend side, I built **TradeRecon**, a microservices platform that reconciles trades between a trading desk and a custodian bank.
 
 Most days also include some competitive programming. I've solved 675+ DSA problems in C++, and I enjoy the way a hard problem forces you to think clearly. Away from the screen, you'll find me into athletics, reading, or exploring whatever new tech has caught my attention.
 
@@ -43,7 +43,7 @@ Most days also include some competitive programming. I've solved 675+ DSA proble
     <td width="24%" valign="top">
       <h3>CSI DJSCE</h3>
       <b>Operations Team Member, Logistics</b><br />
-      <sub>Aug 2025 to May 2026</sub><br /><br />
+      <sub>Aug 2025 to Apr 2026</sub><br /><br />
       <img src="https://img.shields.io/badge/Leadership-Computer%20Society%20of%20India-2563eb?style=flat-square" alt="Computer Society of India" />
     </td>
     <td valign="top">
@@ -93,7 +93,7 @@ If a trade is booked one way by a firm and another way by its custodian bank, po
 
 ## 🧩 More Projects
 
-### 01. CamoVision X · IPD Team Project
+### 01. CamoVision X: AI-Powered Concealed and Adversarial Camouflage Detection · IPD Team Project
 
 <div align="center">
   <img src="./assets/camovision-flow.svg" width="100%" alt="CamoVision X flow: an input frame goes through a YOLOv8m detector and a SINet-V2 segmentation model, and their outputs are fused and exported to ONNX" />
@@ -105,15 +105,15 @@ The detector reached **86.3% mAP@0.5** with **91.4% precision and 80.3% recall**
 
 **Stack:** Python, PyTorch, YOLOv8m, SINet-V2, OpenCV, ONNX.
 
-### 02. AI Traffic System · In progress
+### 02. MargDrishti: AI Traffic System · In progress
 
-I'm currently building an AI-based traffic system for Indian roads with [Yashi](https://github.com/yashishah176). It detects five kinds of violations from CCTV footage: red-light jumping, wrong-side driving, triple riding, riding without a helmet and overspeeding. It reads number plates, falls back on appearance-based re-identification when a plate is hidden, and logs evidence with a cryptographic hash so it can't be quietly changed. We're comparing YOLOv10m and YOLOv8m at every phase, trained on IISc's UVH-26 dataset, which includes two-wheelers. I'll add the repository here once it's ready.
+I'm currently building MargDrishti, an AI-based traffic system for Indian roads with [Yashi](https://github.com/yashishah176). It detects five kinds of violations from CCTV footage: red-light jumping, wrong-side driving, triple riding, riding without a helmet and overspeeding. It reads number plates, falls back on appearance-based re-identification when a plate is hidden, and logs evidence with a cryptographic hash so it can't be quietly changed. We're comparing YOLOv10m and YOLOv8m at every phase, trained on IISc's UVH-26 dataset, which includes two-wheelers. I'll add the repository here once it's ready.
 
 **Stack:** Python, YOLOv10m, YOLOv8m, OpenCV, ANPR, Jupyter.
 
 ### 03. Data Structures & Algorithms · Ongoing
 
-My running collection of DSA solutions in C++, from arrays and hashing to recursion, linked lists, trees, graphs and dynamic programming. It's where most of my 600+ solved problems end up, written the way I'd write them in a contest.
+My running collection of DSA solutions in C++, from arrays and hashing to recursion, linked lists, trees, graphs and dynamic programming. It's where most of my 675+ solved problems end up, written the way I'd write them in a contest.
 
 **Stack:** C++. · [Explore the code in the repository](https://github.com/AKSHAT200905/Data-Structures-and-Algorithms)
 
@@ -121,13 +121,14 @@ My running collection of DSA solutions in C++, from arrays and hashing to recurs
 
 ## 🏆 Achievements & Certifications
 
-- **Competitive programming:** 600+ DSA problems solved in C++ · LeetCode 385+ · CodeChef 2★ (1527) · Codeforces Pupil (1233)
-- **Amazon ML Challenge 2026**: built a business entity resolution pipeline across noisy US, India and France data sources
+- **Competitive programming:** 675+ DSA problems solved in C++ · LeetCode 440+ (rating 1418) · CodeChef 2★ (1540) · Codeforces Pupil (1302)
+- **Amazon ML Challenge 2026** (Team DeBerta): built a business entity resolution pipeline across noisy US, India and France data sources · [repository](https://github.com/AKSHAT200905/amazon-ml-challenge)
 - **Certifications:** Bayesian Statistics: From Concept to Data Analysis (UC Santa Cruz) · Data Processing and Optimization with Generative AI (Microsoft) · Agentic AI and AI Agents: A Primer for Leaders (Vanderbilt) · Using Descriptive Statistics to Analyze Data in R · CCNA: Introduction to Networks (Cisco)
 
 <div align="center">
-  <a href="https://leetcode.com/u/AkJain2005/"><img src="https://img.shields.io/badge/LeetCode-385+%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
-  <a href="https://www.codechef.com/users/akshatjain05"><img src="https://img.shields.io/badge/CodeChef-2★%20%7C%201527%2B-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+  <a href="https://leetcode.com/u/AkJain2005/"><img src="https://img.shields.io/badge/LeetCode-440%2B%20Solved%20%7C%201418-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+  <a href="https://www.codechef.com/users/akshatjain05"><img src="https://img.shields.io/badge/CodeChef-2★%20%7C%201540-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+  <a href="https://codeforces.com/profile/brutalmaster5"><img src="https://img.shields.io/badge/Codeforces-Pupil%20%7C%201302-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
 </div>
 
 ---
