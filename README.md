@@ -96,6 +96,11 @@ If a trade is booked one way by a firm and another way by its custodian bank, po
 ### 01. CamoVision X: AI-Powered Concealed and Adversarial Camouflage Detection · IPD Team Project
 
 <div align="center">
+  <a href="https://github.com/nakuldagade/CAMOVISION-X"><img src="https://img.shields.io/badge/OPEN%20SOURCE-CamoVision%20X-238636?style=for-the-badge&logo=github" alt="Open the CamoVision X repository" /></a>
+  <img src="https://img.shields.io/badge/86.3%25-mAP%400.5-2f81f7?style=for-the-badge" alt="86.3% mAP@0.5" />
+</div>
+
+<div align="center">
   <img src="./assets/camovision-flow.svg" width="100%" alt="CamoVision X flow: an input frame goes through a YOLOv8m detector and a SINet-V2 segmentation model, and their outputs are fused and exported to ONNX" />
 </div>
 
@@ -104,6 +109,8 @@ Camouflage is designed to fool the human eye, which makes it a hard problem for 
 The detector reached **86.3% mAP@0.5** with **91.4% precision and 80.3% recall**, and the segmentation model reached an **MAE of 0.0177**. In plain words, when it flags a target it's usually right, and the remaining misses show where camouflage is still winning. I built it with a four-member team as our IPD project.
 
 **Stack:** Python, PyTorch, YOLOv8m, SINet-V2, OpenCV, ONNX.
+
+[Explore the code in the repository](https://github.com/nakuldagade/CAMOVISION-X)
 
 ### 02. MargDrishti: AI Traffic System · In progress
 
